@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=FF9900&style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=MHamza417&label=Profile%20Views&color=FF9900&style=flat-square" />
 </p>
 
 ---
@@ -221,7 +221,7 @@ AI-based DevSecOps scanner — triggered on every commit, generates AI remediati
 ## 🏆 GitHub Trophies
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
+  <img src="https://github-profile-trophy.vercel.app/?username=MHamza417&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" />
 </p>
 
 ---
@@ -229,25 +229,25 @@ AI-based DevSecOps scanner — triggered on every commit, generates AI remediati
 ## 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=FF9900&icon_color=FF9900" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=FF9900" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=MHamza417&show_icons=true&theme=tokyonight&hide_border=true&title_color=FF9900&icon_color=FF9900" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MHamza417&layout=compact&theme=tokyonight&hide_border=true&title_color=FF9900" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&ring=FF9900&fire=FF9900&currStreakLabel=FF9900" />
+  <img src="https://streak-stats.demolab.com?user=MHamza417&theme=tokyonight&hide_border=true&ring=FF9900&fire=FF9900&currStreakLabel=FF9900" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&color=FF9900&line=FF9900&point=FFFFFF" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MHamza417&theme=tokyo-night&hide_border=true&color=FF9900&line=FF9900&point=FFFFFF" width="100%" />
 </p>
 
 ### 🐍 Watch the snake eat my contributions
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" />
-    <img alt="snake eating contributions" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MHamza417/MHamza417/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MHamza417/MHamza417/output/github-snake.svg" />
+    <img alt="snake eating contributions" src="https://raw.githubusercontent.com/MHamza417/MHamza417/output/github-snake-dark.svg" />
   </picture>
 </p>
 
