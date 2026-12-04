@@ -1,6 +1,6 @@
 <!-- ═══════════════════════════ HEADER ═══════════════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:FF9900&height=220&section=header&text=Muhammad%20Hamza&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DevOps%20Engineer%20%E2%80%A2%20AWS%20%E2%80%A2%20Kubernetes%20%E2%80%A2%20Terraform&descAlignY=60&descSize=18" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:FF9900&height=220&section=header&text=Muhammad%20Hamza&fontSize=60&fontColor=FF9900&stroke=0F2027&strokeWidth=2&animation=fadeIn&fontAlignY=38&desc=DevOps%20Engineer%20%E2%80%A2%20AWS%20%E2%80%A2%20Kubernetes%20%E2%80%A2%20Terraform&descAlignY=60&descSize=18" alt="header" />
 </p>
 
 <p align="center">
